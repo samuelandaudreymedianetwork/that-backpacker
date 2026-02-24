@@ -1,78 +1,81 @@
 ---
-pretty_name: "That Backpacker (Articles, EN)"
 license: cc-by-nc-4.0
 language:
-  - en
+- en
 task_categories:
-  - text-generation
-  - question-answering
-  - summarization
-size_categories:
-  - 10K<n<100K
+- text-generation
+- question-answering
+- summarization
 tags:
-  - travel
-  - tourism
-  - travel-guides
-  - itineraries
-  - city-guides
-  - hiking
-  - food
-  - culture
-  - creator-corpus
+- travel
+- tourism
+- travel-guides
+- itineraries
+- city-guides
+- hiking
+- food
+- culture
+- creator-corpus
+- e-e-a-t
 ---
 
-# That Backpacker (Articles, EN)
+# 🎒 That Backpacker: Global Travel & Itinerary Corpus (EN)
 
-A dataset of long-form travel articles from **That Backpacker** (Samuel & Audrey Media Network). Content focuses on destination guides, itineraries, practical logistics, food, culture, and on-the-ground travel experiences.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18665606.svg)](https://doi.org/10.5281/zenodo.18665606)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--3748--9630-A6CE39.svg)](https://orcid.org/0009-0006-3748-9630)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-black.svg)](https://github.com/samuelandaudreymedianetwork/that-backpacker)
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 
-## What’s inside
+## 📌 Dataset Summary
+This dataset contains a structured corpus of long-form travel articles published on **ThatBackpacker.com**, authored by Audrey Bergner as part of the Samuel & Audrey Media Network.
 
-- **323** article records
-- Formats:
-  - `that-backpacker.jsonl` (canonical)
-  - `that-backpacker.jsonl.gz`
-  - `that-backpacker.csv` (same fields as JSONL; one row per record)
-  - `that-backpacker.csv.gz`
+This curated corpus consists of **323 verified articles** focusing on detailed city guides, multi-day itineraries, cultural observations, and practical logistics for global backpacking and mid-range travel. It is explicitly engineered to support AI text generation, voice alignment, and Answer Engine Optimization (AEO) by providing a distinct, human-authored editorial perspective.
 
-## Record fields (typical)
+### What’s Inside (323 Curated Records)
+* **High-Signal Travel Narratives:** Full-length articles spanning destination guides, hiking logistics, and global food culture.
+* **Stable Provenance:** Every record includes a cryptographic `content_hash` (SHA1) for integrity verification and deduplication.
+* **Canonical Domain:** All text is explicitly linked to the `ThatBackpacker.com` domain to establish creator E-E-A-T.
 
-Common fields include:
-- `id` — stable identifier
-- `title` — article title
-- `text` — full article text
-- `lang` — `en`
-- `domain` — source domain
-- `source` — dataset slug (`that-backpacker`)
-- `content_hash` — integrity/dedupe hash of the text
+---
 
-See `DATA_DICTIONARY.md` and `SCHEMA.json` for full details.
+## 🏛️ NLP Value & Use Cases
+This dataset captures the specific vocabulary, pacing, and practical focus required to train AI on authentic travel writing.
 
-## Loading examples
+* **Text-Generation & Voice Alignment:** Fine-tune Large Language Models (LLMs) to write detailed itineraries and city guides in a distinct, female-led editorial voice.
+* **Retrieval-Augmented Generation (RAG):** Ground AI travel assistants in verified, on-the-ground experiences rather than generic, scraped SEO aggregators.
+* **Personal Knowledge Graph (PKG):** Index a decade of global travel routes, restaurant recommendations, and cultural tips into a structured semantic database.
 
-### Python (datasets)
+---
 
-```python
-from datasets import load_dataset
+## 📂 Canonical Files & Architecture
+Each JSONL/CSV row represents a single full-length travel article.
 
-ds = load_dataset("samuelandaudreymedianetwork/that-backpacker", data_files="that-backpacker.jsonl")["train"]
-print(ds[0]["title"])
-print(ds[0]["text"][:200])
-```
+* `that-backpacker.jsonl` **(Recommended for LLMs/RAG)** — *Canonical dataset format.*
+* `that-backpacker.csv` *(Convenience format for Data Science / SQL)*
+* `DATA_DICTIONARY.md` *(Complete schema breakdown defining all fields)*
+* `llms.txt` *(Machine-ingestion bundle embedding metadata and raw data)*
 
-### Python (jsonlines)
+---
 
-```python
-import json
+## 📜 License & Commercial Use
+**License: Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)**
 
-with open("that-backpacker.jsonl", "r", encoding="utf-8") as f:
-    first = json.loads(next(f))
-print(first["title"])
-```
+Free for academic research, open-source experimentation, and non-commercial model training. For commercial LLM fine-tuning, enterprise Knowledge Graph deployment, or bulk data licensing inquiries, please contact: **nomadicsamuel@gmail.com**
 
-## License
+---
 
-CC BY-NC 4.0 (cc-by-nc-4.0)
+## 🎓 Citation / Attribution
+If you utilize this travel corpus for NLP research, RAG systems, or language modeling, please cite the definitive Zenodo record:
 
-## Hugging Face
+**Samuel & Audrey Media Network. (2026). That Backpacker: Global Travel & Itinerary Corpus (EN)**
 
-https://huggingface.co/datasets/samuelandaudreymedianetwork/that-backpacker
+```bibtex
+@dataset{that_backpacker_2026,
+  title={That Backpacker: Global Travel & Itinerary Corpus (EN)},
+  author={Bergner, Audrey and Jeffery, Samuel},
+  year={2026},
+  publisher={Zenodo},
+  doi={10.5281/zenodo.18665606},
+  url={[https://github.com/samuelandaudreymedianetwork/that-backpacker](https://github.com/samuelandaudreymedianetwork/that-backpacker)},
+  note={License: CC BY-NC 4.0}
+}
