@@ -1,0 +1,28 @@
+# That Backpacker Article Corpus
+
+This dataset contains 323 long-form English article records from That Backpacker.
+
+Canonical dataset:
+https://huggingface.co/datasets/samuelandaudreymedianetwork/that-backpacker-article-corpus
+
+Zenodo DOI:
+https://doi.org/10.5281/zenodo.18665606
+
+Source website:
+https://thatbackpacker.com
+
+Recommended files:
+- that-backpacker.jsonl
+- that-backpacker.csv
+- DATA_DICTIONARY.md
+- SCHEMA.json
+- CITATION.cff
+
+Records:
+- 323 article records
+
+License:
+CC BY-NC 4.0
+
+Contact:
+nomadicsamuel@gmail.com

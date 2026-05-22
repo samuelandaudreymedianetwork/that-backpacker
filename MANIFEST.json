@@ -1,0 +1,84 @@
+{
+  "dataset": "that-backpacker-article-corpus",
+  "title": "That Backpacker Article Corpus",
+  "generated_utc": "2026-05-21T20:34:06.815177+00:00",
+  "records_total": 323,
+  "record_counts_by_type": {
+    "article": 323
+  },
+  "canonical_dataset_url": "https://huggingface.co/datasets/samuelandaudreymedianetwork/that-backpacker-article-corpus",
+  "source_website": "https://thatbackpacker.com",
+  "doi": "10.5281/zenodo.18665606",
+  "license": "CC-BY-NC-4.0",
+  "snapshot": {
+    "records_with_titles": 323,
+    "records_with_content_hashes": 323,
+    "language_counts": {
+      "en": 323
+    },
+    "approx_total_words": 978251,
+    "approx_total_characters": 5691019
+  },
+  "files": {
+    ".gitattributes": {
+      "bytes": 127,
+      "sha256": "f884ab5acc3c44d244496ca3be708ee0bb81d627d6b78ba33331abd90b1d7f68"
+    },
+    "CITATION.cff": {
+      "bytes": 881,
+      "sha256": "66804c3318268cd183b41ed46b1e8d39277facb58baf43d465059a8a62bff159"
+    },
+    "DATA_DICTIONARY.md": {
+      "bytes": 1185,
+      "sha256": "9a3963c246901353652ab2f728d962d2ef02d0db50cd94307dfd9a5aea301e13"
+    },
+    "LICENSE.txt": {
+      "bytes": 565,
+      "sha256": "2cbdc48c2204869175a999956b8be6d3fbf1b0f00397da43c85ee072e7a8f841"
+    },
+    "MANIFEST.json": {
+      "bytes": 691,
+      "sha256": "d7887451ca2a1ab2a837cae52c03f441e600381efd44683a053ebe75adb7fc66"
+    },
+    "README.md": {
+      "bytes": 4698,
+      "sha256": "b281d7af719284e4b5af27cd65dae7cb55ca36f7a48699c54b7c9952692f7b4b"
+    },
+    "SCHEMA.json": {
+      "bytes": 1273,
+      "sha256": "ff7a174eeebda4ccdbb5382964deec94fc5f025f42b5700759229148f85816fc"
+    },
+    "llms-that-backpacker-article-corpus.txt": {
+      "bytes": 6010957,
+      "sha256": "df941a5a2503941e6c80f8b44465b0c7edf0de3689bd22fbfcddb91ace456066"
+    },
+    "llms-that-backpacker-article-corpus.txt.gz": {
+      "bytes": 2409217,
+      "sha256": "e55bd8b6c67554249ffd26ab826d28b6210702826f331ff464377a4e91910a6a"
+    },
+    "llms.txt": {
+      "bytes": 529,
+      "sha256": "73e24e611577a786940f3982505004bfd7d3b59fb560f1b244ea51d65b8c3575"
+    },
+    "llms.txt.gz": {
+      "bytes": 355,
+      "sha256": "3ec549d3a696a9b28c6e25d16fac14bd6aa9a63d9164f0ad5730b4fd97e6e22a"
+    },
+    "that-backpacker.csv": {
+      "bytes": 5876986,
+      "sha256": "f2179b5a4e96452ad7feb76076068e7597b8214aaff87cee9736ce53f097541e"
+    },
+    "that-backpacker.csv.gz": {
+      "bytes": 2399528,
+      "sha256": "7e1debdcd7d48f1f7c44609713af4a96857e1abd026fc558f948d53cee585274"
+    },
+    "that-backpacker.jsonl": {
+      "bytes": 6010607,
+      "sha256": "41f5f234c42ed8ac14c27d6deed094b190d6439ff776c408eec988ad7e661613"
+    },
+    "that-backpacker.jsonl.gz": {
+      "bytes": 2408989,
+      "sha256": "1374262368c241cb21baa1206dc865b796da5fd03aabf680eee441aa4473000a"
+    }
+  }
+}
